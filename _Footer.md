@@ -1,2 +1,2 @@
 ---
-© 2023 NginxProxyManager.SDK
+© 2025 Dapper Dino
