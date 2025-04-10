@@ -1,2 +1,2 @@
 ---
-© 2025 Dapper Dino
+© 2025 DapperMickie - Dapper Dino
