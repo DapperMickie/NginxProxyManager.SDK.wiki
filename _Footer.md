@@ -1,2 +1,2 @@
 ---
-© 2025 DapperMickie - Dapper Dino
+© 2025 [DapperMickie](https://github.com/DapperMickie) - Dapper Dino
